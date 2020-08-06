@@ -17,12 +17,7 @@ Welcome to the tour wiki!
 * [기획안](https://docs.google.com/presentation/d/1Epfw6E0xYsXw09w5wF1QsFg5zvnAtbxlT1NHyj3MWEs/edit#slide=id.g86842d8b31_0_387) 
 * ISSUE 탭 이용
 
-### 정책 정의
-|  | 회원  | 비회원 |
-|---|---|---|
-|이미지 좋아요 기능| O | X |
-|이미지 저장 제한 | 500개 | 50개 |
-|이미지 공유 기능 | O | X | 
+### [정책 정의](https://github.com/DKU-STUDY/Korea-Gallery/wiki/%EC%A0%95%EC%B1%85-%EC%A0%95%EC%9D%98)
 
 ### 일정
 - 8월 5일 기획/기술역할 회의
