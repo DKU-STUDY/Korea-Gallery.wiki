@@ -1,3 +1,5 @@
+이미지 정보를 제공하는 api 를 모아보았습니다. 
+
 ## [한국관광공사 관광사진 정보](https://www.data.go.kr/data/15024675/openapi.do)
 - [API DOCS 한국관광공사_관광사진갤러리_TourAPI활용매뉴얼_v1.1_20170706.docx](https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000001403628&fileDetailSn=0)
 
@@ -51,6 +53,20 @@
 
 ![image](https://user-images.githubusercontent.com/31977543/90037006-a407cd00-dcfe-11ea-8001-1ddbec7777d7.png)
 
+
+## [한국관광공사 무장애 여행 정보](https://www.data.go.kr/data/15012900/openapi.do)
+주제와 가깝지는 않지만 추후. 이런 정보도 아이콘으로 표시해주면 좋을듯
+
+## [대전광역시 문화관광(모범음식점)](https://www.data.go.kr/data/15000863/openapi.do)
+- [대전광역시청_문화관광(음식점)_API활용가이드_v3.docx](https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000001513364&fileDetailSn=0)
+
+음식 테마로 넣으면 괜찮을듯
+
+## [대전광역시 문화관광(관광지)](https://www.data.go.kr/data/15000881/openapi.do)
+
+## [대전광역시 문화관광(숙박정보)](https://www.data.go.kr/data/15001021/openapi.do)
+
+## [대전광역시 문화관광(쇼핑)](https://www.data.go.kr/data/15000867/openapi.do)
 
 
 
