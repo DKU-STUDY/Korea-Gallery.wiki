@@ -29,3 +29,29 @@
 
 ![image](https://user-images.githubusercontent.com/31977543/90035059-568a6080-dcfc-11ea-9e1f-70d7c613ab8b.png)
 
+
+## [한국관광공사 생태관광 정보](https://www.data.go.kr/data/15016069/openapi.do)
+친환경관광 및 지역경제 활성화을 위한 공정관광 정보 제공 지역별, 테마별 생태관광 정보 제공
+
+- [TourAPI_GreenTour_Guide_v1.1_20170922.zip](https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000001391042&fileDetailSn=0)
+
+### 지역 코드 조회
+지역코드, 시군구코드 목록을 조회하는 기능입니다. 
+지역기반 생태관광정보를 통해 지역별로 목록을 보여줄 경우, 지역코드를 이용하여 지역명을 매칭하기 위한 기능입니다.
+
+- 서비스URL http://api.visitkorea.or.kr/openapi/service/rest/GreenTourService/areaCode
+
+![image](https://user-images.githubusercontent.com/31977543/90036268-c8af7500-dcfd-11ea-8e55-c26fec3f64e0.png)
+
+
+### 지역 및 시군구를 기반으로 생태관광정보 목록을 조회
+파라미터에 따라 제목순, 수정일순(최신순), 등록일순, 인기순 정렬검색을 제공합니다.
+
+![image](https://user-images.githubusercontent.com/31977543/90036521-1c21c300-dcfe-11ea-87fb-dc15307e6450.png)
+
+![image](https://user-images.githubusercontent.com/31977543/90037006-a407cd00-dcfe-11ea-8001-1ddbec7777d7.png)
+
+
+
+
+
