@@ -2,6 +2,8 @@
 - [API DOCS 한국관광공사_관광사진갤러리_TourAPI활용매뉴얼_v1.1_20170706.docx](https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000001403628&fileDetailSn=0)
 
 - 신청가능 트래픽 10000001 / 운영계정은 활용사례 등록시 신청하면 트래픽 증가 가능
+
+
 활용승인 절차 개발단계 : 허용 / 운영단계 : 미허용
 
 ![image](https://user-images.githubusercontent.com/31977543/90034551-c0eed100-dcfb-11ea-999d-ff13da35180f.png)
